@@ -38,7 +38,7 @@ log.error("failed with error, fuck the world", e);
 
 1. Debugger Mode：分为 Attach 和 Listener 两种模式（你可能只需要 Attach Mode）。
 2. Host 和 Port 为目标 JVM 所在的 IP 地址 + 调试端口。
-3. Command line：这是需要给目标调试 JVM 添加 JVM 参数的，右边可以选 JDK 版本，有时候并不固定，JDK8 的那条所有都能用，有时候 JDK8 还得用 JDK低版本的那个，说不准。
+3. Command line：这是需要给目标调试 JVM 添加 JVM 参数的，右边可以选 JDK 版本，有时候并不固定，JDK8 的那条所有都能用，有时候 JDK8 还得用 JDK 低版本的那个，说不准。
 
 如果是 Java Application 直接加在启动命令中即可。
 
