@@ -4,7 +4,7 @@ date: "2026-11-28 16:25:22"
 index_img: https://cdn.jsdelivr.net/gh/ReaJason/blog_imgs/LinuxLearning_index_img.png
 tags: [Life, RASP]
 categories: [Blog]
-description: "一名 RASP 研发工程师的三年回顾：从漏洞防护、驻场排查、开源内存马到 AI 时代的下一步。"
+description: "怎么成为 RASP 研发工程师"
 ---
 
 恭喜你成为了一名 RASP 研发工程师。你先花了一个月时间熟悉 Java RASP 的实现原理，也搞熟了怎么安装部署。接着你去了解各种常见的 Web 漏洞，研究防护算法该怎么实现。领导时不时会丢给你一个漏洞或者安全工具仓库，让你研究怎么复现和测试，你顺着这些一路深挖各种漏洞成因，慢慢就维护起了 RASP 防护算法相关的模块。
